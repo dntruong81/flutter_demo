@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 // Bước 1: Mở rộng lớp AppTheme với ChangeNotifier
 class AppTheme extends ChangeNotifier {
   // Quản lý biến trạng thái, mặc định ban đầu là true (giao diện tối)
-  bool _isDarkTheme = true;
+  bool _isDarkTheme = false;
 
   // Cung cấp Getter để lấy ra ThemeMode hiện tại
   ThemeMode get currentTheme => _isDarkTheme ? ThemeMode.dark : ThemeMode.light;

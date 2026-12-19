@@ -32,7 +32,7 @@ class NotificationScreen extends StatelessWidget {
         child: Padding(
           padding: const EdgeInsets.all(16.0), // Tạo khoảng cách nhỏ với cạnh màn hình
           child: Align(
-            alignment: Alignment.topLeft, // Đặt widget con ở góc dưới cùng bên phải
+            alignment: Alignment.center, // Đặt widget con ở góc dưới cùng bên phải
             child: IconButton(
               icon: const Icon(
                 Icons.notifications,

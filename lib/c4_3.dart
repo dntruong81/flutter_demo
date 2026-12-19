@@ -47,7 +47,7 @@ class IconDemoScreen extends StatelessWidget {
             children: [
               // --- ĐOẠN MÃ ICON CỦA BẠN ĐƯỢC ĐẶT TẠI ĐÂY ---
               const Icon(
-                Icons.ac_unit_outlined,
+                Icons.fax_rounded,
                 size: 80,
                 color: Colors.blue,
               ),
@@ -56,7 +56,7 @@ class IconDemoScreen extends StatelessWidget {
               const SizedBox(height: 20), // Tạo khoảng cách nhỏ
 
               Text(
-                'Bông tuyết mùa đông',
+                'Điện thoại',
                 style: TextStyle(
                   fontSize: 20,
                   fontWeight: FontWeight.bold,

@@ -41,7 +41,7 @@ class ContactListScreen extends StatefulWidget {
 class _ContactListScreenState extends State<ContactListScreen> {
   // Tạo danh sách giả lập gồm 20 liên hệ
   final List<Contact> _contacts = List.generate(
-    10,
+    20,
         (index) => Contact(
       name: 'Người dùng thứ ${index + 1}',
       phone: '0908 ${100000 + index}',

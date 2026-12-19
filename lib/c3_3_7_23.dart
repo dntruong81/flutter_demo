@@ -26,7 +26,7 @@ class RegistrationFormScreen extends StatefulWidget {
 class _RegistrationFormScreenState extends State<RegistrationFormScreen> {
   // --- 1. Khai báo biến lưu trạng thái Giới tính (Radio) ---
   // Dùng chuỗi String để lưu lựa chọn hiện tại ('Nam' hoặc 'Nữ')
-  String? _selectedGender = 'Nam';
+  String? _selectedGender = 'Nữ';
 
   // --- 2. Khai báo biến lưu trạng thái Sở thích (Checkbox) ---
   bool _likesSports = false;

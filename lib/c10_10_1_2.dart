@@ -35,7 +35,7 @@ class _TimeDemoScreenState extends State<TimeDemoScreen> {
 
   // Giả lập hàm lấy thời gian từ Internet mất 2.5 giây
   Future<String> fetchTime() async {
-    await Future.delayed(const Duration(milliseconds: 2500));
+    await Future.delayed(const Duration(milliseconds: 5000));
     final now = DateTime.now();
     return 'Bây giờ là: ${now.hour.toString().padLeft(2, '0')}:${now.minute.toString().padLeft(2, '0')}:${now.second.toString().padLeft(2, '0')}';
   }

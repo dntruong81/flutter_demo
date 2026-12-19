@@ -13,6 +13,7 @@ class ApiCall {
       if (response.statusCode == 200) {
         // jsonDecode() bóc tách chuỗi JSON nhận được từ máy chủ
         final Map<String, dynamic> data = jsonDecode(response.body);
+        print (response.body);
         return data['fact'] ?? 'Không tìm thấy dữ liệu sự kiện.';
       } else {
         throw Exception('Lỗi từ máy chủ: Mã lỗi ${response.statusCode}');

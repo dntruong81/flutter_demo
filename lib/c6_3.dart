@@ -45,11 +45,11 @@ class UserAvatarWithStatus extends StatelessWidget {
 
         // 2. Chấm xanh báo trạng thái "Online" nằm đè ở góc trên bên phải
         Positioned(
-          bottom: 0, // Đẩy cách mép dưới một chút để bo theo đường tròn
-          right: -1,  // Đẩy cách mép phải một chút để bo theo đường tròn
+          top: 0, // Đẩy cách mép dưới một chút để bo theo đường tròn
+          right: 1,  // Đẩy cách mép phải một chút để bo theo đường tròn
           child: Container(
-            width: 30,
-            height: 30,
+            width: 20,
+            height: 20,
             decoration: BoxDecoration(
               color: Colors.green, // Màu xanh báo trạng thái Online
               shape: BoxShape.circle,

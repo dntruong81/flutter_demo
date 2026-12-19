@@ -58,7 +58,7 @@ class ProfileCardScreen extends StatelessWidget {
                     width: 4.0,         // Độ dày viền 4 logical pixels
                   ),
                   image: const DecorationImage(
-                    image: NetworkImage('https://picsum.photos/id/600/200/300'), // Tải ảnh đại diện từ mạng
+                    image: NetworkImage('https://picsum.photos/id/500/200/300'), // Tải ảnh đại diện từ mạng
                     fit: BoxFit.cover,
                   ),
                 ),
